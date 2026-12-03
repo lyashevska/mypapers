@@ -56,6 +56,9 @@ You do not need to activate `.venv` first. `./test.sh` creates it and installs i
 <!-- PUBLICATIONS START -->
 ## 📚 Publications
 - **Lyashevska, Olga; Minto, Cóilín; Williams, Rosie S.; Barber, Jonathan L.; Allen, Rebecca; Brownlow, Andrew; Baillie, Andrew; Barnett, James; Davison, Nicholas J.; Deaville, Robert; Doeschate, Mariel ten; Jepson, Paul D.; Kavanagh, Ailbhe S.; McGovern, Evin; Penrose, Rod; Perkins, Matthew W.; McHugh, Brendan; Murphy, Sinéad** (2027). *Retrospective and prospective power analysis for PCB temporal trend detection in juvenile harbour porpoises.* _Environmental Pollution._ 412: 129373. [PDF](pdf/lyashevska2026.pdf) | [BibTeX](bib/lyashevska2026.bib)
+- **Farmani, Vahid; Kniep, Helge; Maros, Mate E.; Lyashevska, Olga; Malone, Fiona; Fiehler, Jens; Morris, Liam** (2026). *A comparative study of causal machine learning
+models for personalized treatment of acute
+ischemic stroke.* _BMC Medical Informatics and Decision Making._ [PDF](pdf/farmani2026.pdf) | [BibTeX](bib/farmani2026.bib)
 - **Klimesova, B.; Ruane, N. M.; Domingo-Bretón, R.; Moroni, F.; Naya-Català, F.; Pérez-Sánchez, J.; O'Dwyer, K.; Lyashevska, O.; Rodger, H.; Talbot, A.** (2026). *Sea Lice (Lepeophtheirus salmonis) Harbour Putative Fish Pathogens: Insights From Illumina and Nanopore Sequencing.* _Journal of Fish Diseases._ 49(9): e70182. [PDF](pdf/klimesova2026b.pdf) | [BibTeX](bib/klimesova2026b.bib)
 - **Klimesova, Bela; O'Dwyer, Katie; D'Arcy, Jack; Talbot, Anita; Lyashevska, Olga; Rodger, Hamish; McManus, Catherine; Ruane, Neil M.** (2026). *Assessing Sea lice infection levels in Irish Atlantic salmon farms: Metrics and treatment trigger levels.* _Aquaculture._ 614: 743568. [PDF](pdf/klimesova2026a.pdf) | [BibTeX](bib/klimesova2026a.bib)
 - **Klimesova B., Lyashevska O., Ruane N., D’Arcy, J., Talbot A., Rodger H., O’Dwyer K.** (2025). *Effects of temporal, geographical and environmental factors on salmon lice (Lepeophtheirus
